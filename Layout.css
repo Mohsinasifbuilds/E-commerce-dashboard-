@@ -1,0 +1,13 @@
+.layout { display: flex; min-height: 100vh; }
+.sidebar { width: 260px; background: #1e1b4b; color: white; padding: 20px; display: flex; flex-direction: column; gap: 6px; position: sticky; top: 0; height: 100vh; }
+.sidebar h2 { margin-bottom: 4px; }
+.userEmail { font-size: 13px; opacity: 0.7; margin-bottom: 16px; word-break: break-all; }
+.sidebar a { color: #c7d2fe; text-decoration: none; padding: 10px 12px; border-radius: 10px; }
+.sidebar a:hover { background: #312e81; color: white; }
+.logoutBtn { margin-top: auto; background: #ef4444; color: white; padding: 11px; border-radius: 10px; font-weight: 600; }
+.main { flex: 1; padding: 24px; }
+@media (max-width: 800px) {
+  .layout { flex-direction: column; }
+  .sidebar { width: 100%; height: auto; position: relative; }
+  .main { padding: 14px; }
+}
